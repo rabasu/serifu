@@ -1,0 +1,7 @@
+# OCR 対象の動画。1行1 URL、# 以降はコメント。
+# 追記して `python -m serifu.pipeline` を回すと、追加分だけが処理される。
+
+https://youtu.be/Xj3VGm5_6p8   # マギレコ 1部7章後編
+https://youtu.be/XL1-mmvVNRc   # マギレコ 2部1章中編
+https://youtu.be/WOz63m4nI-Y   # Christmas String〜指を結んだあの日〜 Part1
+https://youtu.be/RCEbFyi3jDs   # マギレコ - 里見 灯花 魔法少女ストーリー

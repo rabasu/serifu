@@ -1,0 +1,13 @@
+# torch は CUDA 版。manga-ocr は GPU だと段違いに速い（実測 27fps 前後）。
+# CPU で回す場合はこの 3 行を消して torch / torchvision をバージョン指定なしで入れる。
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.13.0+cu126
+torchvision==0.28.0+cu126
+
+manga-ocr==0.1.16
+transformers==5.14.1
+yt-dlp==2026.7.4
+opencv-python==5.0.0.93
+pillow==12.3.0
+numpy==2.5.1
+pytest==9.1.1

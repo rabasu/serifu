@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+src/serifu.egg-info/
+
+# 中間データは大きい（動画 2.3GB / フレーム 7GB）ので追跡しない。
+# 成果物と、手で用意した資料だけ残す。
+data/*
+
+# 著作権上の都合で公開しない。
+data/all_lines.jsonl
+data/character_lines.txt
+data/voices.txt
